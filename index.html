@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NexFlow — A next-generation SaaS platform empowering businesses with intelligent automation, seamless workflows, and powerful analytics. Join thousands of teams transforming their operations.">
+    <title>NexFlow — Intelligent Automation Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating 3D Background Elements -->
+    <div class="bg-shapes" aria-hidden="true">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+        <div class="shape shape-6"></div>
+    </div>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo" id="nav-logo">
+                <div class="logo-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <defs>
+                            <linearGradient id="logoGrad" x1="0" y1="0" x2="32" y2="32">
+                                <stop offset="0%" stop-color="#7c3aed"/>
+                                <stop offset="100%" stop-color="#1e3a8a"/>
+                            </linearGradient>
+                        </defs>
+                        <circle cx="16" cy="16" r="14" fill="url(#logoGrad)"/>
+                        <path d="M10 16 L14 20 L22 12" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    </svg>
+                </div>
+                <span class="logo-text">NexFlow</span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#how-it-works" class="nav-link" id="nav-how">How it Works</a>
+                <a href="#features" class="nav-link" id="nav-features">Features</a>
+                <a href="#pricing" class="nav-link" id="nav-pricing">Pricing</a>
+                <a href="#faq" class="nav-link" id="nav-faq">FAQ</a>
+                <a href="#" class="nav-link nav-login" id="nav-login">Login</a>
+                <a href="#" class="btn btn-nav" id="nav-signup">Sign Up</a>
+            </div>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <header class="hero" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge animate-on-scroll">
+                    <span class="badge-dot"></span>
+                    <span>Trusted by 10,000+ teams worldwide</span>
+                </div>
+                <h1 class="hero-title animate-on-scroll">
+                    Automate Your <span class="gradient-text">Workflows</span><br>
+                    With Intelligence
+                </h1>
+                <p class="hero-subtitle animate-on-scroll">
+                    NexFlow empowers modern businesses with AI-driven automation, real-time analytics, and seamless integrations. Spend less time on manual tasks and more time growing your business.
+                </p>
+                <div class="hero-ctas animate-on-scroll">
+                    <a href="#" class="btn btn-primary" id="hero-join">
+                        <span>Join Now</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#how-it-works" class="btn btn-secondary" id="hero-demo">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M8 7L13 10L8 13V7Z" fill="currentColor"/>
+                        </svg>
+                        <span>Watch Demo</span>
+                    </a>
+                </div>
+                <div class="hero-stats animate-on-scroll">
+                    <div class="stat">
+                        <span class="stat-number" data-target="10000">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Active Users</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="99">0</span><span class="stat-suffix">%</span>
+                        <span class="stat-label">Uptime SLA</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="150">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Integrations</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual animate-on-scroll">
+                <div class="hero-3d-card">
+                    <div class="card-3d-inner">
+                        <div class="dashboard-mockup">
+                            <div class="mockup-header">
+                                <div class="mockup-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <div class="mockup-title">Dashboard</div>
+                            </div>
+                            <div class="mockup-body">
+                                <div class="mockup-chart">
+                                    <div class="chart-bar" style="--h:60%"></div>
+                                    <div class="chart-bar" style="--h:80%"></div>
+                                    <div class="chart-bar" style="--h:45%"></div>
+                                    <div class="chart-bar" style="--h:90%"></div>
+                                    <div class="chart-bar" style="--h:70%"></div>
+                                    <div class="chart-bar" style="--h:85%"></div>
+                                    <div class="chart-bar" style="--h:55%"></div>
+                                </div>
+                                <div class="mockup-metrics">
+                                    <div class="metric-card">
+                                        <div class="metric-icon mc-blue"></div>
+                                        <div class="metric-info">
+                                            <span class="metric-val">$24.5K</span>
+                                            <span class="metric-lbl">Revenue</span>
+                                        </div>
+                                    </div>
+                                    <div class="metric-card">
+                                        <div class="metric-icon mc-purple"></div>
+                                        <div class="metric-info">
+                                            <span class="metric-val">1,284</span>
+                                            <span class="metric-lbl">Users</span>
+                                        </div>
+                                    </div>
+                                    <div class="metric-card">
+                                        <div class="metric-icon mc-green"></div>
+                                        <div class="metric-info">
+                                            <span class="metric-val">+12.5%</span>
+                                            <span class="metric-lbl">Growth</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floating-badge fb-1 glass-card">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" fill="#7c3aed"/></svg>
+                        <span>Real-time</span>
+                    </div>
+                    <div class="floating-badge fb-2 glass-card">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="#10b981" stroke-width="2" stroke-linecap="round"/></svg>
+                        <span>Secure</span>
+                    </div>
+                    <div class="floating-badge fb-3 glass-card">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#f59e0b"/></svg>
+                        <span>Top Rated</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none">
+                <path d="M0 120L48 110C96 100 192 80 288 70C384 60 480 60 576 65C672 70 768 80 864 85C960 90 1056 90 1152 82.5C1248 75 1344 60 1392 52.5L1440 45V120H1392C1344 120 1248 120 1152 120C1056 120 960 120 864 120C768 120 672 120 576 120C480 120 384 120 288 120C192 120 96 120 48 120H0Z" fill="#f8f7ff"/>
+            </svg>
+        </div>
+    </header>
+
+    <!-- ===================== HOW IT WORKS ===================== -->
+    <section class="section how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">How It Works</span>
+                <h2 class="section-title">Get Started in <span class="gradient-text">Three Simple Steps</span></h2>
+                <p class="section-subtitle">From sign-up to full automation in minutes, not months. Our streamlined onboarding process gets you productive instantly.</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card glass-card animate-on-scroll" id="step-1">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="14" r="6" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8 34C8 27.3726 13.3726 22 20 22C26.6274 22 32 27.3726 32 34" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="step-title">Create Account</h3>
+                    <p class="step-desc">Sign up in seconds with your email or SSO. No credit card required to get started.</p>
+                    <div class="step-connector"></div>
+                </div>
+                <div class="step-card glass-card animate-on-scroll" id="step-2">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect x="6" y="8" width="28" height="24" rx="3" stroke="currentColor" stroke-width="2"/>
+                            <path d="M6 16H34M14 8V16M26 8V16" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="20" cy="26" r="3" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="step-title">Connect & Configure</h3>
+                    <p class="step-desc">Link your favorite tools and configure automated workflows using our visual builder.</p>
+                    <div class="step-connector"></div>
+                </div>
+                <div class="step-card glass-card animate-on-scroll" id="step-3">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M8 30L16 22L22 28L32 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M26 14H32V20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="step-title">Launch & Scale</h3>
+                    <p class="step-desc">Go live instantly and watch your productivity soar with intelligent automation at scale.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FEATURES ===================== -->
+    <section class="section features" id="features">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Features</span>
+                <h2 class="section-title">Everything You Need to <span class="gradient-text">Scale Faster</span></h2>
+                <p class="section-subtitle">Powerful tools designed for modern teams. Every feature is built to save time, reduce errors, and accelerate growth.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card glass-card animate-on-scroll" id="feature-1">
+                    <div class="feature-icon fi-purple">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 3L25 9V19L14 25L3 19V9L14 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 13V25M3 9L14 15L25 9" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3 class="feature-title">AI Workflow Engine</h3>
+                    <p class="feature-desc">Build complex automation with our drag-and-drop visual editor powered by machine learning.</p>
+                </div>
+                <div class="feature-card glass-card animate-on-scroll" id="feature-2">
+                    <div class="feature-icon fi-blue">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M3.5 21V7C3.5 5.89543 4.39543 5 5.5 5H22.5C23.6046 5 24.5 5.89543 24.5 7V21C24.5 22.1046 23.6046 23 22.5 23H5.5C4.39543 23 3.5 22.1046 3.5 21Z" stroke="currentColor" stroke-width="2"/><path d="M8 12L12 16L20 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3 class="feature-title">Smart Analytics</h3>
+                    <p class="feature-desc">Real-time dashboards and predictive insights that help you make data-driven decisions instantly.</p>
+                </div>
+                <div class="feature-card glass-card animate-on-scroll" id="feature-3">
+                    <div class="feature-icon fi-navy">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 3C8.47715 3 4 7.47715 4 13C4 18.5228 8.47715 23 14 23C19.5228 23 24 18.5228 24 13C24 7.47715 19.5228 3 14 3Z" stroke="currentColor" stroke-width="2"/><path d="M14 3C11 3 8.5 7.47715 8.5 13C8.5 18.5228 11 23 14 23C17 23 19.5 18.5228 19.5 13C19.5 7.47715 17 3 14 3Z" stroke="currentColor" stroke-width="2"/><path d="M4 13H24" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3 class="feature-title">Global Integrations</h3>
+                    <p class="feature-desc">Connect with 150+ apps and services out of the box. Slack, Salesforce, Jira, and many more.</p>
+                </div>
+                <div class="feature-card glass-card animate-on-scroll" id="feature-4">
+                    <div class="feature-icon fi-green">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 25C14 25 24 20 24 13V6L14 3L4 6V13C4 20 14 25 14 25Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 14L13 17L18 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3 class="feature-title">Enterprise Security</h3>
+                    <p class="feature-desc">SOC2 compliant with end-to-end encryption, SSO, RBAC, and advanced audit logging.</p>
+                </div>
+                <div class="feature-card glass-card animate-on-scroll" id="feature-5">
+                    <div class="feature-icon fi-orange">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M4 14H8L11 5L17 23L20 14H24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3 class="feature-title">Performance Monitoring</h3>
+                    <p class="feature-desc">Track every workflow execution with detailed performance metrics and instant alerting.</p>
+                </div>
+                <div class="feature-card glass-card animate-on-scroll" id="feature-6">
+                    <div class="feature-icon fi-pink">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M21 14C21 17.866 17.866 21 14 21M21 14C21 10.134 17.866 7 14 7M21 14H7M14 21C10.134 21 7 17.866 7 14M14 21V7M14 7C10.134 7 7 10.134 7 14" stroke="currentColor" stroke-width="2"/><circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3 class="feature-title">Team Collaboration</h3>
+                    <p class="feature-desc">Share workflows, comment in real-time, and manage permissions across unlimited teams.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PRICING ===================== -->
+    <section class="section pricing" id="pricing">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Pricing</span>
+                <h2 class="section-title">Simple, Transparent <span class="gradient-text">Pricing</span></h2>
+                <p class="section-subtitle">No hidden fees. No surprises. Choose the plan that fits your team and scale as you grow.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card glass-card animate-on-scroll" id="plan-starter">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Starter</h3>
+                        <p class="pricing-desc">Perfect for small teams getting started with automation.</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="pricing-currency">$</span>
+                        <span class="pricing-price">29</span>
+                        <span class="pricing-period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Up to 5 users</li>
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>10 active workflows</li>
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Basic analytics</li>
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Email support</li>
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>25 integrations</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline" id="plan-starter-cta">Get Started</a>
+                </div>
+                <div class="pricing-card pricing-featured glass-card animate-on-scroll" id="plan-pro">
+                    <div class="pricing-popular">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Professional</h3>
+                        <p class="pricing-desc">For growing teams that need powerful automation tools.</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="pricing-currency">$</span>
+                        <span class="pricing-price">79</span>
+                        <span class="pricing-period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Up to 25 users</li>
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Unlimited workflows</li>
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Advanced analytics & AI</li>
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Priority support</li>
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>100+ integrations</li>
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Custom branding</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary" id="plan-pro-cta">Get Started</a>
+                </div>
+                <div class="pricing-card glass-card animate-on-scroll" id="plan-enterprise">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Enterprise</h3>
+                        <p class="pricing-desc">For large organizations with advanced requirements and compliance needs.</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="pricing-currency"></span>
+                        <span class="pricing-price">Custom</span>
+                        <span class="pricing-period"></span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Unlimited users</li>
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Unlimited everything</li>
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Dedicated account manager</li>
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>24/7 phone support</li>
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>SLA & compliance</li>
+                        <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9L7.5 12.5L14 5.5" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Custom integrations</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline" id="plan-enterprise-cta">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FAQ / WHAT IS NEXFLOW ===================== -->
+    <section class="section faq" id="faq">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">What is <span class="gradient-text">NexFlow</span>?</h2>
+                <p class="section-subtitle">Everything you need to know about our platform. Can't find your answer? Reach out to our support team.</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item glass-card animate-on-scroll" id="faq-1">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What exactly does NexFlow do?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>NexFlow is an intelligent automation platform that helps businesses automate repetitive workflows, analyze data in real-time, and integrate their entire tech stack into one unified system. Think of it as your team's productivity multiplier.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card animate-on-scroll" id="faq-2">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Is there a free trial available?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We offer a 14-day free trial on all plans with no credit card required. You get full access to all features during the trial so you can see exactly how NexFlow fits your workflow.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card animate-on-scroll" id="faq-3">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How secure is my data on NexFlow?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Security is our top priority. We are SOC2 Type II certified, use AES-256 encryption at rest and TLS 1.3 in transit, and support SSO, MFA, and RBAC. Your data is stored in enterprise-grade data centers with 99.99% uptime.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card animate-on-scroll" id="faq-4">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Can I cancel my subscription anytime?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. There are no long-term contracts. You can upgrade, downgrade, or cancel your plan at any time. If you cancel, you'll retain access until the end of your billing period.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card animate-on-scroll" id="faq-5">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What integrations do you support?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We support 150+ integrations including Slack, Salesforce, HubSpot, Jira, GitHub, Google Workspace, Microsoft 365, Stripe, and many more. We also provide a REST API and webhooks for custom integrations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CTA / NEWSLETTER ===================== -->
+    <section class="section cta-section" id="cta">
+        <div class="container">
+            <div class="cta-card glass-card animate-on-scroll">
+                <div class="cta-content">
+                    <h2 class="cta-title">Ready to Transform Your Workflows?</h2>
+                    <p class="cta-subtitle">Join thousands of teams already using NexFlow to automate their work. Get started with a free 14-day trial — no credit card required.</p>
+                    <div class="cta-form" id="newsletter-form">
+                        <div class="input-wrapper">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M2 5L10 11L18 5M2 5V15C2 15.5523 2.44772 16 3 16H17C17.5523 16 18 15.5523 18 15V5M2 5C2 4.44772 2.44772 4 3 4H17C17.5523 4 18 4.44772 18 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <input type="email" placeholder="Enter your email address" class="cta-input" id="cta-email" aria-label="Email address">
+                        </div>
+                        <button class="btn btn-primary cta-submit" id="cta-submit">
+                            <span>Get Started Free</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                    </div>
+                    <p class="cta-note">No spam, ever. We respect your privacy.</p>
+                </div>
+                <div class="cta-decorative" aria-hidden="true">
+                    <div class="cta-ring cta-ring-1"></div>
+                    <div class="cta-ring cta-ring-2"></div>
+                    <div class="cta-ring cta-ring-3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer" id="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 100" fill="none" preserveAspectRatio="none">
+                <path d="M0 50C240 0 480 80 720 50C960 20 1200 80 1440 40V100H0V50Z" fill="currentColor"/>
+            </svg>
+        </div>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="nav-logo footer-logo">
+                    <div class="logo-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <defs><linearGradient id="logoGrad2" x1="0" y1="0" x2="32" y2="32"><stop offset="0%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#60a5fa"/></linearGradient></defs>
+                            <circle cx="16" cy="16" r="14" fill="url(#logoGrad2)"/>
+                            <path d="M10 16 L14 20 L22 12" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                        </svg>
+                    </div>
+                    <span class="logo-text">NexFlow</span>
+                </a>
+                <p class="footer-desc">Empowering modern teams with intelligent automation and seamless workflows.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-link" id="social-twitter" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M18 5C17.4 5.3 16.8 5.5 16.1 5.6C16.8 5.2 17.3 4.5 17.6 3.7C16.9 4.1 16.2 4.4 15.4 4.5C14.7 3.8 13.8 3.3 12.8 3.3C10.8 3.3 9.2 4.9 9.2 6.9C9.2 7.2 9.2 7.5 9.3 7.7C6.5 7.6 4 6.1 2.4 4C2.1 4.5 1.9 5.2 1.9 5.8C1.9 7.1 2.6 8.2 3.6 8.8C3 8.8 2.5 8.6 2 8.4V8.4C2 10.2 3.2 11.6 4.8 12C4.5 12.1 4.1 12.1 3.7 12.1C3.5 12.1 3.2 12.1 3 12C3.5 13.5 4.8 14.6 6.4 14.6C5.1 15.6 3.5 16.2 1.7 16.2C1.4 16.2 1.1 16.2 0.8 16.1C2.4 17.2 4.4 17.8 6.5 17.8C12.8 17.8 16.2 12.2 16.2 7.3V6.9C16.9 6.4 17.5 5.8 18 5Z" fill="currentColor"/></svg>
+                    </a>
+                    <a href="#" class="social-link" id="social-linkedin" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4.5 8.5V16H1.5V8.5H4.5ZM4.7 5.5C4.7 6.3 4.1 7 3 7C1.9 7 1.3 6.3 1.3 5.5C1.3 4.7 1.9 4 3 4C4.1 4 4.7 4.7 4.7 5.5ZM18.7 16H15.7V12C15.7 10.8 15.2 10 14 10C13.1 10 12.5 10.6 12.3 11.1C12.2 11.3 12.2 11.7 12.2 12V16H9.2V8.5H12.2V9.8C12.6 9.1 13.4 8.2 15.1 8.2C17.1 8.2 18.7 9.6 18.7 11.7V16Z" fill="currentColor"/></svg>
+                    </a>
+                    <a href="#" class="social-link" id="social-github" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 1.7C5.3 1.7 1.5 5.5 1.5 10.2C1.5 14 3.9 17.2 7.3 18.3C7.7 18.4 7.8 18.1 7.8 17.9V16.3C5.3 16.8 4.9 15.2 4.9 15.2C4.5 14.2 3.9 14 3.9 14C3.2 13.5 4 13.5 4 13.5C4.8 13.6 5.2 14.3 5.2 14.3C5.9 15.5 7.1 15.1 7.8 14.8C7.9 14.3 8.1 14 8.3 13.8C6.3 13.6 4.2 12.8 4.2 9.6C4.2 8.7 4.5 8 5.2 7.4C5.1 7.2 4.7 6.4 5.3 5.3C5.3 5.3 5.9 5.1 7.8 6.2C8.5 6 9.2 5.9 10 5.9C10.8 5.9 11.5 6 12.2 6.2C14.1 5.1 14.7 5.3 14.7 5.3C15.3 6.4 14.9 7.2 14.8 7.4C15.4 8 15.8 8.7 15.8 9.6C15.8 12.9 13.7 13.6 11.7 13.8C11.9 14 12.2 14.5 12.2 15.2V17.9C12.2 18.1 12.3 18.4 12.7 18.3C16.1 17.2 18.5 14 18.5 10.2C18.5 5.5 14.7 1.7 10 1.7Z" fill="currentColor"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Product</h4>
+                    <a href="#features" class="footer-link">Features</a>
+                    <a href="#pricing" class="footer-link">Pricing</a>
+                    <a href="#" class="footer-link">Integrations</a>
+                    <a href="#" class="footer-link">Changelog</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Company</h4>
+                    <a href="#" class="footer-link">About</a>
+                    <a href="#" class="footer-link">Blog</a>
+                    <a href="#" class="footer-link">Careers</a>
+                    <a href="#" class="footer-link">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Legal</h4>
+                    <a href="#" class="footer-link">Privacy</a>
+                    <a href="#" class="footer-link">Terms</a>
+                    <a href="#" class="footer-link">Security</a>
+                    <a href="#" class="footer-link">GDPR</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 NexFlow. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
